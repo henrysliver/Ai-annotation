@@ -17,3 +17,5 @@ Text,Label
 2. Assign the label based on instructions.
 3. Save your results in the file.
 4. Practice with more examples!
+## Contributing
+If you want to improve this project, add examples, or correct mistakes, please open an issue or submit a pull request!
